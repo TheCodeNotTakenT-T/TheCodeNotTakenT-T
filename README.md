@@ -53,6 +53,26 @@ Built for the FAR AWAY 2026 hackathon.
 
 **[Read the code](https://github.com/TheCodeNotTakenT-T/railmind)**
 
+## KubeInsights
+
+<p>
+<a href="https://cyberpaglus-hnt9.onrender.com">
+  <picture>
+    <source media="(max-width: 640px)" srcset="art/kubeinsights-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="art/kubeinsights-wide-dark.svg">
+    <img width="100%" src="art/kubeinsights-wide-light.svg" alt="46 attack paths flow through an example Kubernetes cluster to its databases. 32 of them go through one pod, web-frontend. When that pod is fixed, 14 are left.">
+  </picture>
+</a>
+</p>
+
+**Finds every way into a Kubernetes cluster, and the one fix that closes the most of them.**
+
+It turns a cluster's permissions into a map and traces each route an attacker could take to the databases. Then it takes out every piece in turn to see which one matters most. The picture shows its example cluster, where 32 of the 46 routes go through a single pod. It can also read a live cluster, look up known vulnerabilities and show what changed since the last scan.
+
+Built with team CyberPaglus for Hack2Future 2.0 at IIIT Dharwad.
+
+**[Try it](https://cyberpaglus-hnt9.onrender.com)** (its free server may need a minute to wake up) or [read the code](https://github.com/DSAI-Society-IIIT-Dharwad/CyberPaglus)
+
 ## Smaller paths
 
 - **[Nihilist-Penguins](https://github.com/TheCodeNotTakenT-T/Nihilist-Penguins)** turns raw thermal images from the Landsat satellites into temperatures. Made with two teammates for ISRO's Bharatiya Antariksh Hackathon 2026.
@@ -62,7 +82,8 @@ Built for the FAR AWAY 2026 hackathon.
 
 <table>
   <tr><td><b>3D and vision</b></td><td>Python, PyTorch, gsplat, COLMAP, Open3D</td></tr>
-  <tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Three.js, Supabase</td></tr>
+  <tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Three.js, Tailwind CSS</td></tr>
+  <tr><td><b>Behind it</b></td><td>FastAPI, NetworkX, Kubernetes, Supabase</td></tr>
   <tr><td><b>Phones</b></td><td>Kotlin, Jetpack Compose, Camera2, WebXR</td></tr>
   <tr><td><b>Agents</b></td><td>Llama 3.3 on Groq, Vercel AI SDK</td></tr>
 </table>
