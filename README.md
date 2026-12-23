@@ -1,116 +1,72 @@
-# TheCodeNotTakenT-T
-A personal portfolio
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&random=false&width=560&lines=Full-Stack+Developer;AI+Agent+Architect;Hackathon+Builder;Solana+Tinkerer;The+Code+Not+Taken+T-T" alt="Typing SVG" />
-  </a>
+<p>
+<a href="art/wood.mjs">
+  <picture>
+    <source media="(max-width: 640px)" srcset="art/wood-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="art/wood-wide-dark.svg">
+    <img width="100%" src="art/wood-wide-light.svg" alt="The Code Not Taken T-T. Two roads part in a yellow wood. The sign at the fork points left to main, and right to the-code-not-taken, where HEAD hangs. A milestone counts the leaves.">
+  </picture>
+</a>
 </p>
 
----
+I take the code less traveled, then debug why it doesn't compile. T-T
 
-### About
+I build things that probably shouldn't exist yet. Pick a hard problem, ship something that works, figure out the rest later.
 
-The username says it all I take the code less traveled. Then debug why it doesn't compile. T-T
+<sub>Every leaf up there is one contribution from my last year on GitHub. The ones still falling are from this week. <a href="art/wood.mjs">A script</a> redraws the wood every night.</sub>
 
-I build things that probably shouldn't exist yet: autonomous AI agents, real-time intelligence dashboards, execution terminals for ecosystems most people are still trying to understand. My process is simple — pick a hard problem, ship something that works, figure out the rest later.
+## Namma Space
 
-Right now I'm deep in multi-agent AI systems and Solana tooling. I build for hackathons, learn by doing, and occasionally write code I immediately push to a repo called `gonna-delete-it-anyway`.
-
-<p align="center">
-  <a href="https://github.com/TheCodeNotTakenT-T"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <!-- Add your socials below — swap the # with your actual links -->
-  <!-- <a href="#"><img src="https://img.shields.io/badge/Twitter-000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a> -->
-  <!-- <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
+<p>
+<a href="https://common-room-366.pages.dev">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/namma-space-still.webp">
+    <img width="100%" src="art/namma-space.webp" alt="A room with a table tennis table appears out of golden light. Someone searches for a door, a yellow path unrolls across the floor, the camera walks along it, then rises until the whole room is seen from above.">
+  </picture>
+</a>
 </p>
 
----
+**Film a building on your phone. Get back a link where anyone can walk through it.**
 
-### Featured Projects
+That clip is the real viewer, in a room rebuilt from one four-minute phone video. You can search the room, follow a path across its floor, lift off the ceiling, or switch on AR and be guided there in person. Behind it are an Android app that coaches you while you film, a 3D pipeline that carries on when its free GPU disappears halfway, and a viewer that needs nothing but a browser.
+
+Built with team ruakpeedkahem at NIT Goa, for the Grand Finale of Techfest 2026-27 at IIT Bombay.
+
+**[Walk around the room](https://common-room-366.pages.dev)** or [see how it works](https://github.com/TheCodeNotTakenT-T/namma-space)
+
+## RailMind
+
+<p>
+<a href="https://github.com/TheCodeNotTakenT-T/railmind">
+  <picture>
+    <source media="(max-width: 640px)" srcset="art/railmind-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="art/railmind-wide-dark.svg">
+    <img width="100%" src="art/railmind-wide-light.svg" alt="A map of five Indian rail corridors with 50 trains on them. Train 12301 falls 25 minutes behind at DDU junction and holds up three trains behind it. Four agents answer in turn: Sentinel, Cascade, Resolution and Communication.">
+  </picture>
+</a>
+</p>
+
+**One late train makes others late. RailMind works out which ones, and what to do about it.**
+
+It simulates 50 trains on five Indian corridors. When one falls behind, four AI agents take turns. The first notices, the second works out who gets held up, the third finds three ways out with platform numbers and times, and the fourth drafts the messages to passengers, station staff and crew. The example in the picture comes from one of its own runs.
+
+Built for the FAR AWAY 2026 hackathon.
+
+**[Read the code](https://github.com/TheCodeNotTakenT-T/railmind)**
+
+## Smaller paths
+
+- **[Nihilist-Penguins](https://github.com/TheCodeNotTakenT-T/Nihilist-Penguins)** turns raw thermal images from the Landsat satellites into temperatures. Made with two teammates for ISRO's Bharatiya Antariksh Hackathon 2026.
+- **[gonna-delete-it-anyway](https://github.com/TheCodeNotTakenT-T/gonna-delete-it-anyway)** was pushed in September 2025. It's still there.
+
+## What I build with
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3>⭐ RailMind</h3>
-      <p><strong>Autonomous cascade delay prevention for Indian Railways</strong></p>
-      <p>A 4-agent AI pipeline that monitors 50 trains across 5 major corridors, detects cascade delays 15–30 minutes before they go unrecoverable, generates 3 concrete resolution options with specific platform numbers and timestamps, and auto-drafts communications for passengers, station masters, and crew — autonomously, in under 10 seconds.</p>
-      <p><em>Built for FAR AWAY 2026 — Railways + Agentic AI.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Groq_LLaMA_3.3-FF6B35?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
-      </p>
-      <a href="https://railmind-lake.vercel.app">🌐 Live Demo</a> · <a href="https://github.com/TheCodeNotTakenT-T/railmind">📂 Repo</a>
-    </td>
-    <td width="50%">
-      <h3>AlphaPulse</h3>
-      <p><strong>Solana smart money tracker & execution terminal</strong></p>
-      <p>A high-fidelity, cyber-financial terminal for tracking real-time whale movements and smart money signals across Solana. Features a custom zero-dependency SVG charting engine, physics-based Framer Motion UI, a mathematically derived Volatility Band, and 6-endpoint Birdeye integration with a parallel-fetch architecture.</p>
-      <p><em>Built for the Frontier Hackathon.</em></p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" />
-        <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-        <img src="https://img.shields.io/badge/Birdeye_API-00C896?style=flat-square&logoColor=white" />
-      </p>
-      <a href="https://alpha-pulse-nu.vercel.app">🌐 Live Demo</a> · <a href="https://github.com/TheCodeNotTakenT-T/AlphaPulse">📂 Repo</a>
-    </td>
-  </tr>
+  <tr><td><b>3D and vision</b></td><td>Python, PyTorch, gsplat, COLMAP, Open3D</td></tr>
+  <tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Three.js, Supabase</td></tr>
+  <tr><td><b>Phones</b></td><td>Kotlin, Jetpack Compose, Camera2, WebXR</td></tr>
+  <tr><td><b>Agents</b></td><td>Llama 3.3 on Groq, Vercel AI SDK</td></tr>
 </table>
 
----
+<br>
 
-### Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=TheCodeNotTakenT-T&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" />
-  <img src="https://github-readme-streak-stats.demolab.com/?user=TheCodeNotTakenT-T&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE"/>
-</p>
-
----
-
-### Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TheCodeNotTakenT-T&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=22D3EE&point=C9D1D9)](https://github.com/TheCodeNotTakenT-T)
-
----
-
-### Contribution Snake
-
-<!-- To enable the snake, create .github/workflows/snake.yml in your profile repo with the action below -->
-<!-- https://github.com/Platane/snk -->
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TheCodeNotTakenT-T/TheCodeNotTakenT-T/output/github-snake-dark.svg" alt="Snake animation" />
-</p>
-
----
-
-<p align="center">
-  <em>Two roads diverged in a yellow wood — I wrote a script to take both.</em>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TheCodeNotTakenT-T&style=for-the-badge&color=22D3EE" alt="Profile Views" />
-</p>
+*Two roads diverged in a yellow wood — I [wrote a script](art/wood.mjs) to take both.*

@@ -1,0 +1,29 @@
+name: Redraw the wood
+
+on:
+  schedule:
+    - cron: '47 18 * * *' # just after midnight in India
+  push:
+    branches: [main]
+    paths: [art/wood.mjs, art/type.mjs, art/letters.json, .github/workflows/wood.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw one leaf for every contribution
+        run: node art/wood.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the picture if it changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --all --message 'Redraw the wood'
+          git push
