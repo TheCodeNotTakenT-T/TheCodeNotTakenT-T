@@ -17,21 +17,21 @@ I build things that probably shouldn't exist yet. Pick a hard problem, ship some
 ## Namma Space
 
 <p>
-<a href="https://common-room-366.pages.dev">
+<a href="https://namma-space-lobby.rpk-nammaspace.workers.dev">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="art/namma-space-still.webp">
-    <img width="100%" src="art/namma-space.webp" alt="A room with a table tennis table appears out of golden light. Someone searches for a door, a yellow path unrolls across the floor, the camera walks along it, then rises until the whole room is seen from above.">
+    <img width="100%" src="art/namma-space.webp" alt="A lobby at IIT Bombay, rebuilt in 3D: stairs up to a wooden door, a curved blue reception desk, a balcony rail. Someone searches for the corridor, a yellow path unrolls across the floor, and the camera walks along it.">
   </picture>
 </a>
 </p>
 
 **Film a building on your phone. Get back a link where anyone can walk through it.**
 
-That clip is the real viewer, in a room rebuilt from one four-minute phone video. You can search the room, follow a path across its floor, lift off the ceiling, or switch on AR and be guided there in person. Behind it are an Android app that coaches you while you film, a 3D pipeline that carries on when its free GPU disappears halfway, and a viewer that needs nothing but a browser.
+That clip is the real viewer, in a lobby at IIT Bombay that I filmed on a phone during the finals. Turning that video into 3D took 46 minutes. You can search the place, follow a path across its floor, lift off the ceiling, or switch on AR and be guided there in person. Behind it are an Android app that coaches you while you film, a 3D pipeline that carries on when its free GPU disappears halfway, and a viewer that needs nothing but a browser.
 
 Built with team ruakpeedkahem at NIT Goa, for the Grand Finale of Techfest 2026-27 at IIT Bombay.
 
-**[Walk around the room](https://common-room-366.pages.dev)** or [see how it works](https://github.com/TheCodeNotTakenT-T/namma-space)
+**[Walk around the lobby](https://namma-space-lobby.rpk-nammaspace.workers.dev)** or [see how it works](https://github.com/TheCodeNotTakenT-T/namma-space)
 
 ## RailMind
 
